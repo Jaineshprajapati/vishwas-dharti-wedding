@@ -10,10 +10,13 @@ const withNames = (lead, a, b) => ({
   joiner: "&",
 });
 
-const PLACE = "Shreenath Nagar, Junagadh";
-const Vidhi_Map = "https://maps.app.goo.gl/c3R8sCieRgfgTURm8?g_st=aw";
+const PLACE =
+  "32 Parmanand Greens, Karan Nagar Rd, near prasang party plot, Kadi";
+const Vidhi_Map = "https://maps.app.goo.gl/kvnbAiaGD6JVXmSh8";
+const Garba_Map = "https://maps.app.goo.gl/dXR9QL3EP8GyrL8w8";
 const HAVELI = "Rang Mahal Haveli";
 const Marriage_Map = "https://maps.app.goo.gl/NFT6oXY9nRjco1XGA?g_st=aw";
+const Reception_Map = "https://maps.app.goo.gl/nQEeSKMD94w5Ke8z7";
 
 const event = (id, o) => ({
   id,
@@ -32,7 +35,7 @@ export const inviteData = {
   music: {
     src: "/music/background_music.mp3",
     label: "Background Music",
-    credit: "Background Music by Chirag Bajaniya",
+    credit: "Background Music by Vishwas Bajaniya",
     volume: 0.5,
   },
 
@@ -40,10 +43,10 @@ export const inviteData = {
     showDeity: true,
     blessing: "|| Shree Ganeshaya Namah ||",
     introLine: "Together with our families, we invite you to the wedding of",
-    partnerOne: "Chirag",
+    partnerOne: "Vishwas",
     partnerJoiner: "&",
-    partnerTwo: "Bhakti",
-    weddingDateISO: "2027-02-12T07:00:00+05:30",
+    partnerTwo: "Dharti",
+    weddingDateISO: "2027-02-25T05:00:00+05:30",
     scrollHint: "Scroll down",
     saveHeading: "Save the Date",
     scratchKicker: "SCRATCH TO UNLOCK",
@@ -54,19 +57,19 @@ export const inviteData = {
   families: {
     heading: "The Families",
     one: {
-      name: "Chirag Bajaniya",
+      name: "Vishwas Darji",
       parents: withNames(
         "Son of",
-        "Mr. Jayantibhai Bajaniya",
-        "Mrs. Manishaben Bajaniya",
+        "Mr. Mukeshbhai Darji",
+        "Mrs. Manishaben Darji",
       ),
     },
     two: {
-      name: "Bhakti Tank",
+      name: "Dharti Loladiya",
       parents: withNames(
         "Daughter of",
-        "Mr. Kishorbhai Tank",
-        "Mrs. Bhavnaben Tank",
+        "Mr. Bhaveshbhai Loladiya",
+        "Mrs. Shilpaben Loladiya",
       ),
     },
   },
@@ -79,60 +82,68 @@ export const inviteData = {
     calendarLabel: "Add to Calendar",
     split: false, // true = groom / bride picker, false = one combined schedule
     one: {
-      label: "Chirag",
+      label: "Vishwas",
       team: "Groom",
       photo: "/assets/templates/rajasthan-palace/v1/side-groom.webp",
       items: [
         event("g1", {
           illustration: "grahshanti",
-          name: "Grahshanti",
-          date: "2027-02-11",
-          time: "13:30",
-          venue: `Shyam Vadi`,
-          address: PLACE,
+          name: "Ganesh Sthapana & Mandap Muhurat",
+          date: "2027-02-24",
+          time: "07:00",
+          venue: `32 Parmanand Greens, Karan Nagar Rd, near prasang party plot, Kadi`,
+          // address: PLACE,
           mapUrl: Vidhi_Map,
         }),
         event("g2", {
-          illustration: "Mameru",
-          name: "Mameru",
-          date: "2027-02-11",
-          time: "14:00",
-          venue: `Shyam Vadi`,
-          address: PLACE,
+          illustration: "kalash",
+          name: "Grahshanti",
+          date: "2027-02-24",
+          time: "9:00",
+          venue: `32 Parmanand Greens, Karan Nagar Rd, near prasang party plot, Kadi`,
+          // address: PLACE,
           mapUrl: Vidhi_Map,
         }),
         event("g3", {
-          illustration: "haldi-1",
-          name: "Haldi Ceremony",
-          date: "2027-02-11",
-          time: "16:00",
-          venue: `Shyam Vadi`,
-          address: PLACE,
+          illustration: "bhojan",
+          name: "Bhojan Samaroh",
+          date: "2027-02-24",
+          time: "11:30",
+          venue: `32 Parmanand Greens, Karan Nagar Rd, near prasang party plot, Kadi`,
+          // address: PLACE,
           mapUrl: Vidhi_Map,
         }),
         event("g4", {
           illustration: "sangeet-1",
           name: "Garba Night",
-          date: "2027-02-11",
-          time: "20:30",
-          venue: `Shyam Vadi`,
-          address: PLACE,
-          mapUrl: Vidhi_Map,
+          date: "2027-02-24",
+          time: "21:00",
+          venue: `Someshwar Tirth Party Plot`,
+          address: "Bhimnath Mahadev Rd, Bhaupura, Kadi",
+          mapUrl: Garba_Map,
         }),
         event("g5", {
-          illustration: "wedding-1",
+          illustration: "wedding-4",
           name: "Baraat & Wedding",
-          date: "2027-02-12",
-          time: "07:00",
-          venue: `Gurjar Kshatriya Kadiya Samaj`,
-          address: "Piplana",
+          date: "2027-02-25",
+          time: "5:00",
+          venue: `Patidar Hall`,
+          address: "Patdi",
           mapUrl: Marriage_Map,
         }),
-       
+        event("g5", {
+          illustration: "wedding-reception-1",
+          name: "Reception",
+          date: "2027-02-26",
+          time: "19:00",
+          venue: `Trisha Party Plot`,
+          address: "Kadi - Thol Rd, Dashama, Kadi",
+          mapUrl: Reception_Map,
+        }),
       ],
     },
     two: {
-      label: "Bhakti",
+      label: "Dharti",
       team: "Bride",
       photo: "/assets/templates/rajasthan-palace/v1/side-bride.webp",
       items: [
@@ -225,8 +236,8 @@ export const inviteData = {
     heading: "",
     message: "",
     signoff: "With love,",
-    signed: "Chirag & Bhakti",
-    hashtag: "#ChiragWedsBhakti",
+    signed: "Vishwas & Dharti",
+    hashtag: "#VishwasWedsDharti",
     button: "Send a Wish Lantern",
     wishes: [
       "Happy Married Life! બાકી નોકઝોક તો ચાલતી જ રહેશે! 😂",

@@ -49,6 +49,8 @@ const LOCAL_ILLUSTRATIONS = new Set([
   "wedding-4",
   "wedding-reception-1",
   "grahshanti",
+  "bhojan",
+  "kalash",
   "Mameru",
 ]);
 
