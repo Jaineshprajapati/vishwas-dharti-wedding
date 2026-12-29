@@ -129,7 +129,7 @@ export const inviteData = {
           time: "5:00",
           venue: `Patidar Hall`,
           address: "Patdi",
-          mapUrl: Marriage_Map,
+          mapUrl: Vidhi_Map,
         }),
         event("g5", {
           illustration: "wedding-reception-1",
